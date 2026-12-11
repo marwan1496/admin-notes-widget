@@ -1,0 +1,14 @@
+#adnotes_notes_widget .inside{margin:0;padding:0}
+.adnotes-form{display:flex;flex-direction:column;gap:8px;align-items:flex-start;padding:12px;border-bottom:1px solid #f0f0f1}
+.adnotes-form textarea{width:100%;box-sizing:border-box;resize:vertical}
+.adnotes-flash{margin:0;padding:8px 12px;background:#edfaef;color:#007017;border-bottom:1px solid #f0f0f1}
+.adnotes-empty,.adnotes-more{margin:0;padding:12px;color:#646970}
+.adnotes-list{margin:0;padding:0;max-height:420px;overflow:auto}
+.adnotes-note{margin:0;padding:12px;border-bottom:1px solid #f0f0f1}
+.adnotes-note:last-child{border-bottom:0}
+.adnotes-note.is-pinned{background:#fcf9e8;border-left:3px solid #dba617;padding-left:9px}
+.adnotes-body{word-wrap:break-word;overflow-wrap:anywhere}
+.adnotes-meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px;color:#646970;font-size:12px}
+.adnotes-meta .dashicons{font-size:14px;width:14px;height:14px;vertical-align:text-bottom;color:#996800}
+.adnotes-actions a{margin-left:10px;text-decoration:none}
+.adnotes-actions .adnotes-delete{color:#b32d2e}
